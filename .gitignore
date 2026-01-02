@@ -1,0 +1,19 @@
+# IntelliJ
+.idea/
+
+# Backend (Spring)
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# Frontend (React/Vite)
+frontend/node_modules/
+frontend/dist/
+
+# Env
+.env
+.env.local
+
+# Logs
+*.log
